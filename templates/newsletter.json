@@ -1,0 +1,7 @@
+{
+  "name": "Newsletter",
+  "subject": "{company} Monthly Newsletter — {month} Edition",
+  "body_text": "Hi {name},\n\nHere's your monthly update from {company} for {month}.\n\n[CONTENT HERE]\n\nStay awesome!\n— {company} Team",
+  "body_html": "<!DOCTYPE html>\n<html>\n<head><meta charset=\"UTF-8\"><style>\n  body { font-family: Georgia, serif; background: #fff8f0; margin: 0; padding: 20px; }\n  .container { background: white; max-width: 600px; margin: auto; border-radius: 8px; overflow: hidden; border: 1px solid #e0e0e0; }\n  .header { background: #ff6b35; color: white; padding: 30px; text-align: center; }\n  .header h1 { margin: 0; font-size: 24px; }\n  .body { padding: 30px; color: #444; line-height: 1.7; }\n  .footer { background: #333; color: #ccc; padding: 20px; text-align: center; font-size: 12px; }\n</style></head>\n<body>\n  <div class=\"container\">\n    <div class=\"header\"><h1>📰 {company} Newsletter</h1><p style=\"margin:5px 0 0; opacity:0.9;\">{month} Edition</p></div>\n    <div class=\"body\">\n      <p>Hi <strong>{name}</strong>,</p>\n      <p>Welcome to your monthly roundup from <strong>{company}</strong>!</p>\n      <p>[Your newsletter content goes here...]</p>\n      <p>Thanks for being part of our community!</p>\n      <p>Best,<br><strong>The {company} Team</strong></p>\n    </div>\n    <div class=\"footer\">© 2025 {company}</div>\n  </div>\n</body></html>",
+  "placeholders": ["{name}", "{company}", "{month}"]
+}

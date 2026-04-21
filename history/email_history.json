@@ -1,0 +1,146 @@
+[
+  {
+    "email": "ali@example.com",
+    "name": "Ali Hassan",
+    "subject": "Welcome to HK Academy, Ali Hassan! \u00f0\u0178\u017d\u2030",
+    "status": "Sent",
+    "timestamp": "2025-01-15T10:32:11",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "sara@example.com",
+    "name": "Sara Khan",
+    "subject": "Welcome to HK Academy, Sara Khan! \u00f0\u0178\u017d\u2030",
+    "status": "Sent",
+    "timestamp": "2025-01-15T10:32:13",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "bilal@example.com",
+    "name": "Bilal Ahmed",
+    "subject": "Welcome to TechCorp, Bilal Ahmed! \u00f0\u0178\u017d\u2030",
+    "status": "Sent",
+    "timestamp": "2025-01-15T10:32:15",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "invalid-email",
+    "name": "Bad Contact",
+    "subject": "N/A",
+    "status": "Failed - Invalid Email",
+    "timestamp": "2025-01-15T10:32:17",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "fatima@example.com",
+    "name": "Fatima Zahra",
+    "subject": "HK Academy Monthly Newsletter \u00e2\u20ac\u201d January Edition",
+    "status": "Sent",
+    "timestamp": "2025-01-20T14:05:22",
+    "template": "Newsletter"
+  },
+  {
+    "email": "ali@example.com",
+    "name": "Ali Hassan",
+    "subject": "Welcome to HK Academy, Ali Hassan! \ud83c\udf89",
+    "status": "Failed",
+    "timestamp": "2026-04-21T11:20:15.541758",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "sara@example.com",
+    "name": "Sara Khan",
+    "subject": "Welcome to HK Academy, Sara Khan! \ud83c\udf89",
+    "status": "Failed",
+    "timestamp": "2026-04-21T11:20:24.906711",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "bilal@example.com",
+    "name": "Bilal Ahmed",
+    "subject": "Welcome to TechCorp, Bilal Ahmed! \ud83c\udf89",
+    "status": "Failed",
+    "timestamp": "2026-04-21T11:20:29.823670",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "junaidmujahid247@gmail.com",
+    "name": "M junaid",
+    "subject": "Welcome to Global Tech, M junaid! \ud83c\udf89",
+    "status": "Failed",
+    "timestamp": "2026-04-21T11:20:39.173209",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "ali@example.com",
+    "name": "Ali Hassan",
+    "subject": "Welcome to HK Academy, Ali Hassan! \ud83c\udf89",
+    "status": "Failed",
+    "timestamp": "2026-04-21T11:23:08.289296",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "ali@example.com",
+    "name": "Ali Hassan",
+    "subject": "Welcome to HK Academy, Ali Hassan! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:10.170313",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "sara@example.com",
+    "name": "Sara Khan",
+    "subject": "Welcome to HK Academy, Sara Khan! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:13.311963",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "bilal@example.com",
+    "name": "Bilal Ahmed",
+    "subject": "Welcome to TechCorp, Bilal Ahmed! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:16.415906",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "fatima@example.com",
+    "name": "Fatima Zahra",
+    "subject": "Welcome to HK Academy, Fatima Zahra! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:19.565666",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "omar@example.com",
+    "name": "Omar Sheikh",
+    "subject": "Welcome to StartupXY, Omar Sheikh! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:22.691742",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "aisha@example.com",
+    "name": "Aisha Malik",
+    "subject": "Welcome to HK Academy, Aisha Malik! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:25.795060",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "hamza@example.com",
+    "name": "Hamza Raza",
+    "subject": "Welcome to TechCorp, Hamza Raza! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:28.988212",
+    "template": "Welcome Email"
+  },
+  {
+    "email": "junaidmujahid247@gmail.com",
+    "name": "M Junaid",
+    "subject": "Welcome to Global Tech, M Junaid! \ud83c\udf89",
+    "status": "Sent",
+    "timestamp": "2026-04-21T11:24:32.116980",
+    "template": "Welcome Email"
+  }
+]

@@ -1,0 +1,23 @@
+2026-04-21 11:15:53,686 - ERROR - SMTP auth failed
+2026-04-21 11:20:06,188 - ERROR - Send error for ali@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-4891bba6276sm66432955e9.0 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:08,641 - ERROR - Send error for ali@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-4891bba6276sm66432955e9.0 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:15,539 - ERROR - SMTP auth failed
+2026-04-21 11:20:17,995 - ERROR - Send error for sara@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-489e124f6c7sm28641235e9.29 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:20,453 - ERROR - Send error for sara@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-489e124f6c7sm28641235e9.29 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:24,904 - ERROR - Send error for sara@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-489e124f6c7sm28641235e9.29 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:29,821 - ERROR - SMTP auth failed
+2026-04-21 11:20:32,282 - ERROR - Send error for junaidmujahid247@gmail.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. ffacd0b85a97d-43fe4e3a7b4sm32771317f8f.22 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:34,727 - ERROR - Send error for junaidmujahid247@gmail.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. ffacd0b85a97d-43fe4e3a7b4sm32771317f8f.22 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:20:39,170 - ERROR - Send error for junaidmujahid247@gmail.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. ffacd0b85a97d-43fe4e3a7b4sm32771317f8f.22 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:23:08,288 - ERROR - SMTP auth failed
+2026-04-21 11:23:10,759 - ERROR - Send error for sara@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. ffacd0b85a97d-43fe4e3a341sm38727974f8f.24 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:23:13,201 - ERROR - Send error for sara@example.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. ffacd0b85a97d-43fe4e3a341sm38727974f8f.24 - gsmtp', 'junaidmujahid247@gmail.com')
+2026-04-21 11:23:38,701 - INFO - SMTP connected as junaidmujahid247@gmail.com
+2026-04-21 11:24:10,170 - INFO - Email sent to ali@example.com | Subject: Welcome to HK Academy, Ali Hassan! \U0001f389
+2026-04-21 11:24:13,311 - INFO - Email sent to sara@example.com | Subject: Welcome to HK Academy, Sara Khan! \U0001f389
+2026-04-21 11:24:16,415 - INFO - Email sent to bilal@example.com | Subject: Welcome to TechCorp, Bilal Ahmed! \U0001f389
+2026-04-21 11:24:19,564 - INFO - Email sent to fatima@example.com | Subject: Welcome to HK Academy, Fatima Zahra! \U0001f389
+2026-04-21 11:24:22,691 - INFO - Email sent to omar@example.com | Subject: Welcome to StartupXY, Omar Sheikh! \U0001f389
+2026-04-21 11:24:25,795 - INFO - Email sent to aisha@example.com | Subject: Welcome to HK Academy, Aisha Malik! \U0001f389
+2026-04-21 11:24:28,988 - INFO - Email sent to hamza@example.com | Subject: Welcome to TechCorp, Hamza Raza! \U0001f389
+2026-04-21 11:24:32,116 - INFO - Email sent to junaidmujahid247@gmail.com | Subject: Welcome to Global Tech, M Junaid! \U0001f389

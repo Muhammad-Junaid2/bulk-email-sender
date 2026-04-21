@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Ali Hassan",
+    "email": "ali@example.com",
+    "company": "HK Academy",
+    "role": "Student",
+    "month": "January",
+    "discount": "20",
+    "code": "ALI20",
+    "expiry": "2025-02-28"
+  },
+  {
+    "name": "Sara Khan",
+    "email": "sara@example.com",
+    "company": "HK Academy",
+    "role": "Instructor",
+    "month": "January",
+    "discount": "15",
+    "code": "SARA15",
+    "expiry": "2025-02-28"
+  },
+  {
+    "name": "Bilal Ahmed",
+    "email": "bilal@example.com",
+    "company": "TechCorp",
+    "role": "Manager",
+    "month": "January",
+    "discount": "25",
+    "code": "BILAL25",
+    "expiry": "2025-02-28"
+  },
+  {
+    "name": "M junaid",
+    "email": "junaidmujahid247@gmail.com",
+    "company": "Global Tech",
+    "role": "Manager",
+    "month": "January",
+    "discount": "25",
+    "code": "Junaid247",
+    "expiry": "2025-02-28"
+  }
+]
